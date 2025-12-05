@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('header.css');
+@import url('home.css');
+@import url('menu.css');
+@import url('testimonials.css');
+@import url('footer.css');
+
+:root {
+    /* Cores Primárias */
+    --primary-color: #e9a209;
+    --primary-color-light: #ffcb45;
+    --primary-color-lighter: #ffdf8e;
+    --primary-color-lightest: #ffe8b4;
+    --secondary-color: #ffe100;
+
+    /* Cores de Fundo */
+    --background-color: #fff9ea;
+    --white: #fff;
+
+    /* Cores de Texto */
+    --text-color: #1d1d1d;
+    --text-color-light: #434343;
+
+    --shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    font-family: "Poppins", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+main {
+    margin-top: 90px;
+}
+
+section {
+    padding: 28px 8%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.space {
+    position: absolute;
+    border: none;
+    width: 300px;
+    height: 2px;
+    top: -80px;
+}
+
+.btn-default {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    text-decoration: none;
+    background-color: var(--primary-color-light);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.btn-default:hover {
+    background-color: var(--primary-color-lighter);
+}
+
+.social-media-buttons {
+    display: flex;
+    gap: 18px;
+}
+
+.section-title{
+    color: var(--primary-color);
+    font-size: 2.1rem;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 1.5rem;
+    text-align: center;
+}
